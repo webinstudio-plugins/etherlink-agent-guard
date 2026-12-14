@@ -1,0 +1,50 @@
+{
+  "name": "@webinstudio/etherlink-agent-guard",
+  "version": "0.1.0",
+  "description": "Etherlink-native & Multi-Chain (Tezos Etherlink, Taiko Alethia, Avalanche C-Chain) Autonomous Agent EIP-712 Session Guard, Deliverable-Hash Escrow, ERC-8004 Capability Registry & x402 Prompt-Injection Firewall SDK by WebinStudio",
+  "author": "Juhan Lee <WebinStudio / 웹인스튜디오>",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/sdk/index.js",
+  "types": "./dist/sdk/index.d.ts",
+  "bin": {
+    "etherlink-agent-guard": "./dist/sdk/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/sdk/index.d.ts",
+      "import": "./dist/sdk/index.js"
+    }
+  },
+  "scripts": {
+    "compile": "node contracts/compile.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run compile && tsc -p tsconfig.json",
+    "test": "vitest run --maxWorkers=2",
+    "cli": "tsx sdk/cli.ts",
+    "deploy:etherlink-shadownet": "tsx scripts/deploy-multichain.ts --network etherlink-shadownet",
+    "deploy:etherlink-mainnet": "tsx scripts/deploy-multichain.ts --network etherlink-mainnet",
+    "deploy:taiko-hoodi": "tsx scripts/deploy-multichain.ts --network taiko-hoodi",
+    "deploy:taiko-alethia": "tsx scripts/deploy-multichain.ts --network taiko-alethia",
+    "deploy:avalanche-fuji": "tsx scripts/deploy-multichain.ts --network avalanche-fuji",
+    "deploy:avalanche-cchain": "tsx scripts/deploy-multichain.ts --network avalanche-cchain",
+    "deck": "node scripts/build-deck.mjs"
+  },
+  "dependencies": {
+    "@ethereumjs/common": "^10.1.3",
+    "@ethereumjs/evm": "^10.1.3",
+    "@ethereumjs/statemanager": "^10.1.3",
+    "@ethereumjs/util": "^10.1.3",
+    "solc": "0.8.24",
+    "viem": "^2.21.54"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

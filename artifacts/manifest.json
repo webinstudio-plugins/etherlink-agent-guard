@@ -1,0 +1,60 @@
+{
+  "compilerVersion": "0.8.24+commit.e11b9ed9.Emscripten.clang",
+  "evmVersion": "shanghai",
+  "optimizer": {
+    "enabled": true,
+    "runs": 200
+  },
+  "warningsCount": 0,
+  "errorsCount": 0,
+  "contracts": {
+    "AgentCapabilityRegistry": {
+      "sourceName": "AgentCapabilityRegistry.sol",
+      "bytecodeSizeBytes": 4421,
+      "deployedBytecodeSizeBytes": 4392,
+      "eip170Percent": 17.9,
+      "abiEntryCount": 24,
+      "bytecodeSha256": "5c160af7833fe354c51d85d8c45ea681286073403befd5695a6b2961f1ad3579"
+    },
+    "AgentSessionGuard": {
+      "sourceName": "AgentSessionGuard.sol",
+      "bytecodeSizeBytes": 11036,
+      "deployedBytecodeSizeBytes": 10650,
+      "eip170Percent": 43.3,
+      "abiEntryCount": 61,
+      "bytecodeSha256": "fd67d4950dc615edc95f881a1736df6102214e2e1837d1e0b15095fc3223ea6f"
+    },
+    "DeliverableHashEscrow": {
+      "sourceName": "DeliverableHashEscrow.sol",
+      "bytecodeSizeBytes": 6846,
+      "deployedBytecodeSizeBytes": 6566,
+      "eip170Percent": 26.7,
+      "abiEntryCount": 38,
+      "bytecodeSha256": "f9a37519fb230493d9ae00f8134d1cd462111038ced2c19a75410749828d98c5"
+    },
+    "SafeERC20Minimal": {
+      "sourceName": "interfaces/IERC20Minimal.sol",
+      "bytecodeSizeBytes": 135,
+      "deployedBytecodeSizeBytes": 85,
+      "eip170Percent": 0.3,
+      "abiEntryCount": 3,
+      "bytecodeSha256": "080ba54f7353fe9bb38617bde2dde5d6cab9b3ed70196d122d9438f8499b733f"
+    },
+    "MaliciousReentrantTarget": {
+      "sourceName": "mocks/MaliciousReentrantTarget.sol",
+      "bytecodeSizeBytes": 680,
+      "deployedBytecodeSizeBytes": 651,
+      "eip170Percent": 2.6,
+      "abiEntryCount": 5,
+      "bytecodeSha256": "b9caa3f56f461351202a5c4631137616ce0c5588470af7d6452a6e4ea68c525e"
+    },
+    "MockUSDC": {
+      "sourceName": "mocks/MockUSDC.sol",
+      "bytecodeSizeBytes": 1531,
+      "deployedBytecodeSizeBytes": 1502,
+      "eip170Percent": 6.1,
+      "abiEntryCount": 14,
+      "bytecodeSha256": "b3b1b0c5814a672732e0570a44cdcf2f451e1cadcde0ecd8d5e7c34a52fb7ea8"
+    }
+  }
+}

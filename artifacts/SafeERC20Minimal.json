@@ -1,0 +1,32 @@
+{
+  "contractName": "SafeERC20Minimal",
+  "sourceName": "interfaces/IERC20Minimal.sol",
+  "compilerVersion": "0.8.24+commit.e11b9ed9.Emscripten.clang",
+  "evmVersion": "shanghai",
+  "optimizer": {
+    "enabled": true,
+    "runs": 200
+  },
+  "abi": [
+    {
+      "inputs": [],
+      "name": "SafeApproveFailed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "SafeTransferFailed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "SafeTransferFromFailed",
+      "type": "error"
+    }
+  ],
+  "bytecode": "0x60556032600b8282823980515f1a607314602657634e487b7160e01b5f525f60045260245ffd5b305f52607381538281f3fe730000000000000000000000000000000000000000301460806040525f80fdfea26469706673582212200e883dde6465db3ab775b533d4206160abf8600bad116b7a2e8b55350361351a64736f6c63430008180033",
+  "deployedBytecode": "0x730000000000000000000000000000000000000000301460806040525f80fdfea26469706673582212200e883dde6465db3ab775b533d4206160abf8600bad116b7a2e8b55350361351a64736f6c63430008180033",
+  "bytecodeSizeBytes": 135,
+  "deployedBytecodeSizeBytes": 85,
+  "bytecodeSha256": "080ba54f7353fe9bb38617bde2dde5d6cab9b3ed70196d122d9438f8499b733f"
+}
